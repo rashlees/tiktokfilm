@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 30.11.2026
-## Tema: Aksiyon · "Nefes Kesen 5 Aksiyon Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 01.12.2026
+## Tema: Gerilim · "Uykunu Kaçıracak 5 Gerilim Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Nefes Kesen 5 Aksiyon Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Uykunu Kaçıracak 5 Gerilim Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Nefes Kesen 5 Aksiyon Filmi 🍿
+Uykunu Kaçıracak 5 Gerilim Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Adrenalin arıyorsan bu 5 film tam sana göre 👊
+Sonunu tahmin edemeyeceğin 5 gerilim 😱
 
-1️⃣ Cazcı Kardeşler (1980) — ⭐ 7.7
-     Jake Blues, hapisten çıktıktan sonra kardeşi Elwood'la birlikte rahibeler tarafından ba...
-2️⃣ Ölümcül Takip (2008) — ⭐ 7.8
-     Joong-ho eski ve kirli bir dedektif polis olup finansal sorunlar yaşarken çareyi kadın ...
-3️⃣ İnanılmaz Aile (2004) — ⭐ 7.7
-     Animasyon kahramanı Mr Incredible adı altında dünyada var olan kötülüklerle mücadele ed...
-4️⃣ Ip Man (2008) — ⭐ 7.8
-     Wing Chun kung fu ustası Ip Man'ın hayatını konu alan bir dövüş sanatları filmidir.
-5️⃣ Kara Şövalye Yükseliyor (2012) — ⭐ 7.8
-     Bölge Başsavcısı Harvey Dent'in ölümünün ardından Batman, savcının itibarının zedelenme...
+1️⃣ Predator: Killer of Killers (2025) — ⭐ 7.8
+     Bu orijinal animasyon antolojisi, insanlık tarihinin en dişli üç savaşçısının izinden g...
+2️⃣ Dogville (2003) — ⭐ 7.7
+     Peşindeki mafyadan kaçarak Rocky Dağları'ndaki izole bir kasabaya sığınan Grace, korunm...
+3️⃣ Kötü Deha (2017) — ⭐ 7.8
+     Lynn, sınavlarda arkadaşlarına kopya vererek para kazanan zeki bir lise öğrencisidir.
+4️⃣ El robo del siglo (2020) — ⭐ 7.7
+     El robo del siglo, Arjantin'de gerçekleşen bir banka soygununun hikayesini konu ediyor.
+5️⃣ Fargo (1996) — ⭐ 7.8
+     Jerry Lundegaard borçları olan bir sahtekârdır.
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Nefes Kesen 5 Aksiyon Filmi 🎬 Kaydet, unutma!
-1. Cazcı Kardeşler · 2. Ölümcül Takip · 3. İnanılmaz Aile · 4. Ip Man · 5. Kara Şövalye Yükseliyor
+Uykunu Kaçıracak 5 Gerilim Filmi 🎬 Kaydet, unutma!
+1. Predator: Killer of Killers · 2. Dogville · 3. Kötü Deha · 4. El robo del siglo · 5. Fargo
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #aksiyon #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #gerilim #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
