@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 03.12.2026
-## Tema: Komedi · "Kahkaha Garantili 5 Komedi"
+# 🎬 BUGÜNÜN VİDEOSU — 04.12.2026
+## Tema: Dram · "Yüreğine Dokunacak 5 Dram Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Kahkaha Garantili 5 Komedi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Yüreğine Dokunacak 5 Dram Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Kahkaha Garantili 5 Komedi 🍿
+Yüreğine Dokunacak 5 Dram Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Gününü kurtaracak 5 komedi filmi 😂
+Seni benden alacak 5 dram filmi 🥲
 
-1️⃣ Kural Dışı (2019) — ⭐ 7.8
-     Kural Dışı, okul öncesi eğitimcisi olan bir adam ile özel eğitim alması gereken gençler...
-2️⃣ Çizmeli Kedi: Son Dilek (2022) — ⭐ 8.2
-     Herkesin sevgilisi, korkusuz kedi geri dönüyor.
-3️⃣ Modern Zamanlar (1936) — ⭐ 8.3
-     Charlie Chaplin, son sessiz filminde yüksek tempolu işi sebebiyle çıldıran bir fabrika ...
-4️⃣ Geleceğe Dönüş (1985) — ⭐ 8.3
-     Dönemin özellikle tasarımıyla öne çıkan otomobillerinden olan bir DeLoran'ın içine gizl...
-5️⃣ Isabelle'e Sesli Mesaj (2026) — ⭐ 8.3
-     Genç bir kadının ölen kız kardeşine bıraktığı, komik itiraflar içeren sesli mesajlar ya...
+1️⃣ Bir Salyangozun Anıları (2024) — ⭐ 8.1
+     Bir Salyangozun Anıları, karmakarışık hayat mücadelesinin toz dumanının ortasında kendi...
+2️⃣ Geçmişin Gölgesinde (1998) — ⭐ 8.3
+     Derek Vinyard (EDWARD NORTON), beyaz ırkın üstünlüğüne inanan bir grup gencin karizmati...
+3️⃣ Başkalarının Hayatı (2006) — ⭐ 8.0
+     Doğu Almanya'nın kapalı politik atmosferi içinde, partiye ve devlete sadakatleri sürekl...
+4️⃣ Sessiz Kalma (2018) — ⭐ 8.1
+     Aşırı yoksul bir bölgede büyüyen 16 yaşındaki Starr artık banliyödeki özel bir hazırlık...
+5️⃣ Görünmeyen Misafir (2017) — ⭐ 8.1
+     Adrian Doria kariyerinde hızla yükselen bir iş adamıdır.
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Kahkaha Garantili 5 Komedi 🎬 Kaydet, unutma!
-1. Kural Dışı · 2. Çizmeli Kedi: Son Dilek · 3. Modern Zamanlar · 4. Geleceğe Dönüş · 5. Isabelle'e Sesli Mesaj
+Yüreğine Dokunacak 5 Dram Filmi 🎬 Kaydet, unutma!
+1. Bir Salyangozun Anıları · 2. Geçmişin Gölgesinde · 3. Başkalarının Hayatı · 4. Sessiz Kalma · 5. Görünmeyen Misafir
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #komedi #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #dram #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
