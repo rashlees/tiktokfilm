@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 06.12.2026
-## Tema: Romantik · "İçini Isıtacak 5 Romantik Film"
+# 🎬 BUGÜNÜN VİDEOSU — 07.12.2026
+## Tema: Aksiyon · "Nefes Kesen 5 Aksiyon Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **İçini Isıtacak 5 Romantik Film**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Nefes Kesen 5 Aksiyon Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-İçini Isıtacak 5 Romantik Film 🍿
+Nefes Kesen 5 Aksiyon Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Bu 5 filmden sonra âşık olacaksın 💘
+Adrenalin arıyorsan bu 5 film tam sana göre 👊
 
-1️⃣ Delidolu 2 (2020) — ⭐ 7.6
-     Üniversite için karar zamanı yaklaşırken Elle; Noah'yla yaşadığı uzun mesafeli ilişki, ...
-2️⃣ Her Şeyin Teorisi (2014) — ⭐ 7.8
-     Film, modern bilim ve teknoloji tarihini değiştiren İngiliz fizikçi ve teorisyen Stephe...
-3️⃣ Şampiyon (2008) — ⭐ 7.5
-     Randy, artık okul ve müsamere salonlarında dövüşerek geçinmeye çalışmaktadır.
-4️⃣ Rüzgâr Yükseliyor (2013) — ⭐ 7.8
-     Rüzgâr Yükseliyor, uçaklara bir hayli ilgili olan ve bir gün uzman bir uçak tasarımcısı...
-5️⃣ Victoria (2015) — ⭐ 7.6
-     Berlin'e yeni taşınmış ve bu şehrin kurallarına göre yaşamayı öğrenmeye çalışan Victori...
+1️⃣ Maymunlar Cehennemi (1968) — ⭐ 7.7
+     Bir grup astronot, çok uzun bir yolculuğun sonunda uyanarak, bilinmeyen bir gezegene in...
+2️⃣ Mad Max: Fury Road (2015) — ⭐ 7.6
+     Çalkantılı geçmişi Mad Max’i hayatta kalmak için en iyi yolun yalnız olmak gerektiğine ...
+3️⃣ Evangelion: 1.0 Yalnız Değilsin (2007) — ⭐ 7.6
+     1995 yılında TV'de yayınlanıp çok popüler olan bir animasyon eserine yeni sahneler ve g...
+4️⃣ Avatar (2009) — ⭐ 7.6
+     Bir hırsızlık olayında ağabeyi ölen yarı felçli Jake Sully, Pandora adındaki uzak bir g...
+5️⃣ Yenilmez 3 (2010) — ⭐ 7.6
+     Maksimum seviyede korunan hapishanede gizli dövüşler düzenlenmektedir Dünyanın dört bir...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-İçini Isıtacak 5 Romantik Film 🎬 Kaydet, unutma!
-1. Delidolu 2 · 2. Her Şeyin Teorisi · 3. Şampiyon · 4. Rüzgâr Yükseliyor · 5. Victoria
+Nefes Kesen 5 Aksiyon Filmi 🎬 Kaydet, unutma!
+1. Maymunlar Cehennemi · 2. Mad Max: Fury Road · 3. Evangelion: 1.0 Yalnız Değilsin · 4. Avatar · 5. Yenilmez 3
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #romantik #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #aksiyon #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
