@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 09.12.2026
-## Tema: Bilim Kurgu · "Aklını Uçuracak 5 Bilim Kurgu"
+# 🎬 BUGÜNÜN VİDEOSU — 10.12.2026
+## Tema: Komedi · "Kahkaha Garantili 5 Komedi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Aklını Uçuracak 5 Bilim Kurgu**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Kahkaha Garantili 5 Komedi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Aklını Uçuracak 5 Bilim Kurgu 🍿
+Kahkaha Garantili 5 Komedi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Beynini yakacak 5 bilim kurgu filmi 🤯
+Gününü kurtaracak 5 komedi filmi 😂
 
-1️⃣ Thor: Ragnarok (2017) — ⭐ 7.6
-     Marvel Stüdyoları'nın Thor: Ragnarok filminde, Thor evrenin diğer tarafında tutukludur ...
-2️⃣ Grip (2013) — ⭐ 7.5
-     Bilenmeyen bir hastalık aniden baş gösterir, bölgesel yıkımlara sebep olur.
-3️⃣ Ex Machina (2015) — ⭐ 7.6
-     Caleb, dünyanın önde gelen internet şirketlerinden birinde çalışan bir yazılımcıdır.
-4️⃣ Kök (2014) — ⭐ 7.6
-     Dr.
-5️⃣ Rogue One: Bir Star Wars Hikayesi (2016) — ⭐ 7.5
-     Lucasfilm'den Star Wars bağımsız filmlerinin ilki geliyor.
+1️⃣ Kahvaltı Kulübü (1985) — ⭐ 7.7
+     Cumartesi günü kaldıkları cezada okulun sporcusu, dâhisi, zorbası, prensesi ve yalnız g...
+2️⃣ Köşedeki Dükkân (1940) — ⭐ 8.0
+     Hediyelik eşya dükkanında çalışan Alfred Kralik ve yeni işe giren Klara Novak, tanışır ...
+3️⃣ Genç Sherlock (1924) — ⭐ 8.1
+     Sherlock, bir sinema salonunda film oynatıcısıdır ama hayal dünyasında yaşar.
+4️⃣ Öldüren Şüphe (1963) — ⭐ 7.7
+     Kayak tatiline giden Regina Paris'e döndüğünde kocasından boşanmak ister.
+5️⃣ 3 Aptal (2009) — ⭐ 8.0
+     Hindistan’da mühendislik okuyan Farhan, bu bölüme ailesinin zoruyla girmiştir.
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Aklını Uçuracak 5 Bilim Kurgu 🎬 Kaydet, unutma!
-1. Thor: Ragnarok · 2. Grip · 3. Ex Machina · 4. Kök · 5. Rogue One: Bir Star Wars Hikayesi
+Kahkaha Garantili 5 Komedi 🎬 Kaydet, unutma!
+1. Kahvaltı Kulübü · 2. Köşedeki Dükkân · 3. Genç Sherlock · 4. Öldüren Şüphe · 5. 3 Aptal
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #bilimkurgu #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #komedi #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
