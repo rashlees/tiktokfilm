@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 11.12.2026
-## Tema: Dram · "Yüreğine Dokunacak 5 Dram Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 12.12.2026
+## Tema: Korku · "Geceleri İzlenmez 5 Korku Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Yüreğine Dokunacak 5 Dram Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Geceleri İzlenmez 5 Korku Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Yüreğine Dokunacak 5 Dram Filmi 🍿
+Geceleri İzlenmez 5 Korku Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Seni benden alacak 5 dram filmi 🥲
+Tek başına izleme dersem? 👻
 
-1️⃣ Evangelion: Bir Seferde Üç Kez 3.0+1.0 (2021) — ⭐ 8.2
-     Dördüncü Etki'nin ardından, Evangelion'ları olmadan mahsur kalan Shinji, Asuka ve Rei, ...
-2️⃣ Onur Savaşı (2012) — ⭐ 8.1
-     40 yaşındaki Lucas, geçirdiği zor boşanma döneminin ardından hayatını yeniden düzene ko...
-3️⃣ Zincirsiz (2012) — ⭐ 8.2
-     Amerikan İç Savaşı’ndan iki yıl önce geçen hikâye, eski bir köle olan Django’nun Alman ...
-4️⃣ Beni Adınla Çağır (2017) — ⭐ 8.1
-     1983 yılı yazı sırasında 17 yaşındaki Amerikalı-İtalyan Elio Perlman günlerini ailesini...
-5️⃣ Hizmetçi (2016) — ⭐ 8.2
-     1930'larda geçen hikayede kendisini Kont olarak tanıtan bir dolandırıcı, gizemli ve saf...
+1️⃣ Jaws (1975) — ⭐ 7.7
+     Küçük bir sahil kasabasının tek geçim kaynağı yaz ayları boyunca kasabaya tatil yapmaya...
+2️⃣ Freddy'nin Pizza Dükkanında Beş Gece (2023) — ⭐ 7.2
+     Sorunlu bir güvenlik görevlisi, Freddy Fazbear's Pizza'da çalışmaya başlar.
+3️⃣ Nosferatu, Bir Dehşet Senfonisi (1922) — ⭐ 7.6
+     Nosferatu 1922 yılında Almanya'da çekilen Alman Dışavurumculuğu akımının başyapıtlarınd...
+4️⃣ King Kong (1933) — ⭐ 7.6
+     Uzak ve ıssız bir adaya ayak basan Carl Denham yönetimindeki bir film ekibi, yerlilerce...
+5️⃣ Kapan (2017) — ⭐ 7.6
+     Chris Washington, kız arkadaşı Rose Armitage ile uzak mesafe ilişkisi yaşayan bir gençtir.
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Yüreğine Dokunacak 5 Dram Filmi 🎬 Kaydet, unutma!
-1. Evangelion: Bir Seferde Üç Kez 3.0+1.0 · 2. Onur Savaşı · 3. Zincirsiz · 4. Beni Adınla Çağır · 5. Hizmetçi
+Geceleri İzlenmez 5 Korku Filmi 🎬 Kaydet, unutma!
+1. Jaws · 2. Freddy'nin Pizza Dükkanında Beş Gece · 3. Nosferatu, Bir Dehşet Senfonisi · 4. King Kong · 5. Kapan
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #dram #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #korku #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
