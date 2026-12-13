@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 12.12.2026
-## Tema: Korku · "Geceleri İzlenmez 5 Korku Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 13.12.2026
+## Tema: Romantik · "İçini Isıtacak 5 Romantik Film"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Geceleri İzlenmez 5 Korku Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **İçini Isıtacak 5 Romantik Film**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Geceleri İzlenmez 5 Korku Filmi 🍿
+İçini Isıtacak 5 Romantik Film 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Tek başına izleme dersem? 👻
+Bu 5 filmden sonra âşık olacaksın 💘
 
-1️⃣ Jaws (1975) — ⭐ 7.7
-     Küçük bir sahil kasabasının tek geçim kaynağı yaz ayları boyunca kasabaya tatil yapmaya...
-2️⃣ Freddy'nin Pizza Dükkanında Beş Gece (2023) — ⭐ 7.2
-     Sorunlu bir güvenlik görevlisi, Freddy Fazbear's Pizza'da çalışmaya başlar.
-3️⃣ Nosferatu, Bir Dehşet Senfonisi (1922) — ⭐ 7.6
-     Nosferatu 1922 yılında Almanya'da çekilen Alman Dışavurumculuğu akımının başyapıtlarınd...
-4️⃣ King Kong (1933) — ⭐ 7.6
-     Uzak ve ıssız bir adaya ayak basan Carl Denham yönetimindeki bir film ekibi, yerlilerce...
-5️⃣ Kapan (2017) — ⭐ 7.6
-     Chris Washington, kız arkadaşı Rose Armitage ile uzak mesafe ilişkisi yaşayan bir gençtir.
+1️⃣ Hong Kong Ekspresi (1994) — ⭐ 8.0
+     Film, PC 233 ve PC 633 yaka nolu iki polisin sevgilileri tarafından terk edilmeleri son...
+2️⃣ Külkedisi Adam (2005) — ⭐ 7.6
+     Amerikan tarihinin en büyük efsanelerinden İrlanda asıllı boksör James Braddock’un gerç...
+3️⃣ İlk Aşk (2010) — ⭐ 8.0
+     Bryce ve Julie ikinci sınıfta tanışmıştır.
+4️⃣ Gün Doğmadan (1995) — ⭐ 8.0
+     Fransız yüksek lisans öğrencisi Celine ile Amerikalı Jesse, Budapeşte-Viyana treninde b...
+5️⃣ Aşk Zamanı (2000) — ⭐ 8.1
+     1960’ların başlarında Hong Kong’da, bitişik dairelerde yaşayan iki komşu, Bay Chow ve B...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Geceleri İzlenmez 5 Korku Filmi 🎬 Kaydet, unutma!
-1. Jaws · 2. Freddy'nin Pizza Dükkanında Beş Gece · 3. Nosferatu, Bir Dehşet Senfonisi · 4. King Kong · 5. Kapan
+İçini Isıtacak 5 Romantik Film 🎬 Kaydet, unutma!
+1. Hong Kong Ekspresi · 2. Külkedisi Adam · 3. İlk Aşk · 4. Gün Doğmadan · 5. Aşk Zamanı
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #korku #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #romantik #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
