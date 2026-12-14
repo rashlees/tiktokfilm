@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 13.12.2026
-## Tema: Romantik · "İçini Isıtacak 5 Romantik Film"
+# 🎬 BUGÜNÜN VİDEOSU — 14.12.2026
+## Tema: Aksiyon · "Nefes Kesen 5 Aksiyon Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **İçini Isıtacak 5 Romantik Film**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Nefes Kesen 5 Aksiyon Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-İçini Isıtacak 5 Romantik Film 🍿
+Nefes Kesen 5 Aksiyon Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Bu 5 filmden sonra âşık olacaksın 💘
+Adrenalin arıyorsan bu 5 film tam sana göre 👊
 
-1️⃣ Hong Kong Ekspresi (1994) — ⭐ 8.0
-     Film, PC 233 ve PC 633 yaka nolu iki polisin sevgilileri tarafından terk edilmeleri son...
-2️⃣ Külkedisi Adam (2005) — ⭐ 7.6
-     Amerikan tarihinin en büyük efsanelerinden İrlanda asıllı boksör James Braddock’un gerç...
-3️⃣ İlk Aşk (2010) — ⭐ 8.0
-     Bryce ve Julie ikinci sınıfta tanışmıştır.
-4️⃣ Gün Doğmadan (1995) — ⭐ 8.0
-     Fransız yüksek lisans öğrencisi Celine ile Amerikalı Jesse, Budapeşte-Viyana treninde b...
-5️⃣ Aşk Zamanı (2000) — ⭐ 8.1
-     1960’ların başlarında Hong Kong’da, bitişik dairelerde yaşayan iki komşu, Bay Chow ve B...
+1️⃣ Demon Slayer: Sonsuzluk Kalesi (2025) — ⭐ 8.8
+     İblis Avcıları Birliği üyeleri ve Hashira'lar, iblislere karşı yaklaşan savaşa hazırlık...
+2️⃣ Kardeşler Savaşı (2004) — ⭐ 8.0
+     Kore Savaşı’ndan yıllar sonra, savaş alanda yapılan bir kazı Jin Tae Lee'yi geçmişe göt...
+3️⃣ Zack Snyder'ın Adalet Birliği (2021) — ⭐ 8.1
+     Süpermen’in nihai fedakarlığının boşuna olmamasını sağlamaya kararlı olan Bruce Wayne, ...
+4️⃣ Kara Şövalye (2008) — ⭐ 8.5
+     Batman, Teğmen Jim Gordon ve Bölge Savcısı Harvey Dent’in yardımlarıyla, şehir sokaklar...
+5️⃣ Örümcek-Adam: Yepyeni Bir Gün (2026) — ⭐ 8.4
+     Artık onu hatırlamayan bir dünyada tam zamanlı olarak Örümcek Adamlık yapmak ve eski ar...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-İçini Isıtacak 5 Romantik Film 🎬 Kaydet, unutma!
-1. Hong Kong Ekspresi · 2. Külkedisi Adam · 3. İlk Aşk · 4. Gün Doğmadan · 5. Aşk Zamanı
+Nefes Kesen 5 Aksiyon Filmi 🎬 Kaydet, unutma!
+1. Demon Slayer: Sonsuzluk Kalesi · 2. Kardeşler Savaşı · 3. Zack Snyder'ın Adalet Birliği · 4. Kara Şövalye · 5. Örümcek-Adam: Yepyeni Bir Gün
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #romantik #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #aksiyon #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
