@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 14.12.2026
-## Tema: Aksiyon · "Nefes Kesen 5 Aksiyon Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 15.12.2026
+## Tema: Gerilim · "Uykunu Kaçıracak 5 Gerilim Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Nefes Kesen 5 Aksiyon Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Uykunu Kaçıracak 5 Gerilim Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Nefes Kesen 5 Aksiyon Filmi 🍿
+Uykunu Kaçıracak 5 Gerilim Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Adrenalin arıyorsan bu 5 film tam sana göre 👊
+Sonunu tahmin edemeyeceğin 5 gerilim 😱
 
-1️⃣ Demon Slayer: Sonsuzluk Kalesi (2025) — ⭐ 8.8
-     İblis Avcıları Birliği üyeleri ve Hashira'lar, iblislere karşı yaklaşan savaşa hazırlık...
-2️⃣ Kardeşler Savaşı (2004) — ⭐ 8.0
-     Kore Savaşı’ndan yıllar sonra, savaş alanda yapılan bir kazı Jin Tae Lee'yi geçmişe göt...
-3️⃣ Zack Snyder'ın Adalet Birliği (2021) — ⭐ 8.1
-     Süpermen’in nihai fedakarlığının boşuna olmamasını sağlamaya kararlı olan Bruce Wayne, ...
-4️⃣ Kara Şövalye (2008) — ⭐ 8.5
-     Batman, Teğmen Jim Gordon ve Bölge Savcısı Harvey Dent’in yardımlarıyla, şehir sokaklar...
-5️⃣ Örümcek-Adam: Yepyeni Bir Gün (2026) — ⭐ 8.4
-     Artık onu hatırlamayan bir dünyada tam zamanlı olarak Örümcek Adamlık yapmak ve eski ar...
+1️⃣ Baskın 2 (2014) — ⭐ 7.6
+     Elit bir özel kuvvetler ekibinin acemi üyesi Rama'ya suç dünyasının ünlü bir isminin de...
+2️⃣ Akıl Defteri (2000) — ⭐ 8.2
+     Karısını tecavüz edip öldüren adamın peşine düşen Leonard Shelby'nin tek amacı intikam ...
+3️⃣ Köstebek (2006) — ⭐ 8.2
+     Güney Boston'daki İrlanda Mafyasını çökertmek için polis, yeraltı dünyasına sızması ama...
+4️⃣ JFK: Kapanmayan Dosya (1991) — ⭐ 7.6
+     Amerikan başkanı Kennedy'nin tartışmalı suikastı ardında onlarca sanık ve komplo teoris...
+5️⃣ Acımasız Katil (1989) — ⭐ 7.6
+     Bu tür filmlerde şimdiye kadar gördüğünüz her şeyi unutun.
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Nefes Kesen 5 Aksiyon Filmi 🎬 Kaydet, unutma!
-1. Demon Slayer: Sonsuzluk Kalesi · 2. Kardeşler Savaşı · 3. Zack Snyder'ın Adalet Birliği · 4. Kara Şövalye · 5. Örümcek-Adam: Yepyeni Bir Gün
+Uykunu Kaçıracak 5 Gerilim Filmi 🎬 Kaydet, unutma!
+1. Baskın 2 · 2. Akıl Defteri · 3. Köstebek · 4. JFK: Kapanmayan Dosya · 5. Acımasız Katil
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #aksiyon #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #gerilim #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
