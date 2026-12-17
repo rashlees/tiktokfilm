@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 16.12.2026
-## Tema: Bilim Kurgu · "Aklını Uçuracak 5 Bilim Kurgu"
+# 🎬 BUGÜNÜN VİDEOSU — 17.12.2026
+## Tema: Komedi · "Kahkaha Garantili 5 Komedi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Aklını Uçuracak 5 Bilim Kurgu**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Kahkaha Garantili 5 Komedi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Aklını Uçuracak 5 Bilim Kurgu 🍿
+Kahkaha Garantili 5 Komedi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Beynini yakacak 5 bilim kurgu filmi 🤯
+Gününü kurtaracak 5 komedi filmi 😂
 
-1️⃣ Hoplayanlar (2026) — ⭐ 8.1
-     Hayvansever Mabel, insan bilincini gerçeğe yakın robotik hayvanlara aktarmak için tasar...
-2️⃣ Jurassic Park (1993) — ⭐ 8.0
-     Mağaralarda yapılan kazı çalışmaları sonucunda dinozorların yaşadığı tarih öncesi çağa ...
-3️⃣ Şey (1982) — ⭐ 8.1
-     Antarktika'da bir grup ABD'li bilim insanı Norveçli meslekdaşlarının boş ve yıkık araşt...
-4️⃣ Robot Ron: Bir Sorun Var (2021) — ⭐ 7.8
-     Dünya, robotlala çocukların yakın arkadaş olduğu bir hale gelmiştir.
-5️⃣ Nimona (2023) — ⭐ 7.8
-     Üstüne trajik bir suç atılan şövalye, şekil değiştiren mücadeleci bir genç kızla el ele...
+1️⃣ Kaptan Fantastik (2016) — ⭐ 7.9
+     Ben ve Leslie, çocuklarını alışıgeldik medeniyet kalıplarının dışında, konvansiyonel eğ...
+2️⃣ Dangal (2016) — ⭐ 7.9
+     Eski bir güreşçi olan Mahavir Singh Phogat, toplumsal ön yargılara rağmen kızlarını İng...
+3️⃣ Aya Seyahat (1902) — ⭐ 7.9
+     Prof.
+4️⃣ Aya Yolculuk (1973) — ⭐ 7.9
+     Dolandırıcı Moses Pray buhranlı yılların hüküm sürdüğü yıllarda altın dişinin ardına sa...
+5️⃣ Şahane Oyun (1966) — ⭐ 7.9
+     II.
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Aklını Uçuracak 5 Bilim Kurgu 🎬 Kaydet, unutma!
-1. Hoplayanlar · 2. Jurassic Park · 3. Şey · 4. Robot Ron: Bir Sorun Var · 5. Nimona
+Kahkaha Garantili 5 Komedi 🎬 Kaydet, unutma!
+1. Kaptan Fantastik · 2. Dangal · 3. Aya Seyahat · 4. Aya Yolculuk · 5. Şahane Oyun
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #bilimkurgu #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #komedi #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
