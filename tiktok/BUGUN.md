@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 18.12.2026
-## Tema: Dram · "Yüreğine Dokunacak 5 Dram Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 19.12.2026
+## Tema: Korku · "Geceleri İzlenmez 5 Korku Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Yüreğine Dokunacak 5 Dram Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Geceleri İzlenmez 5 Korku Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Yüreğine Dokunacak 5 Dram Filmi 🍿
+Geceleri İzlenmez 5 Korku Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Seni benden alacak 5 dram filmi 🥲
+Tek başına izleme dersem? 👻
 
-1️⃣ Metropolis (1927) — ⭐ 8.1
-     Gelecek zaman… İnsanlar iki gruba ayrılmış durumdadır: düşünenler (ancak hiçbir makinen...
-2️⃣ Yedinci Mühür (1957) — ⭐ 8.1
-     Ortaçağ'da Haçlı Seferleri'nden dönen bir şövalye savaşlar sırasında hep ölümle burun b...
-3️⃣ Persona (1966) — ⭐ 8.1
-     Genç bir hemşire olan Alma, her bakımdan sağlıklı görünen ancak konuşmayı reddeden aktr...
-4️⃣ İz Sürücü (1979) — ⭐ 8.1
-     Bir nevi kıyamet sonrası gelecekte, isimsiz bir ülkedeyiz.
-5️⃣ Cinayet Günlüğü (2003) — ⭐ 8.1
-     Askeri diktatörlük ile yönetilen, soğuk savaşın son yıllarının yaşandığı Güney Kore'de ...
+1️⃣ Alien: Romulus (2024) — ⭐ 7.2
+     Uzay sömürgecileri Rain, Andy, Tyler, Kay, Bjorn ve Navarro, görünüşte tamamen terk edi...
+2️⃣ Konuş Benimle (2023) — ⭐ 7.1
+     Genç bir arkadaş grubu buldukları mumyalanmış lanetli bir eli kullanarak ruhları nasıl ...
+3️⃣ Kötü Ruh (1982) — ⭐ 7.2
+     Evlerinin bir mezarlık üzerine kurulu olduğunu bilmeyen Freeling ailesi kısa zamanda kö...
+4️⃣ #살아있다 (2020) — ⭐ 7.2
+     Aniden ortaya çıkan gizemli bir virüs salgını bir anda tüm Seul'u kaplar ve hızla kontr...
+5️⃣ Gizli Gerçek (2020) — ⭐ 7.2
+     Run, annesi tarafından herkesten ve her şeyden uzak bir şekilde yetiştirilen genç bir k...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Yüreğine Dokunacak 5 Dram Filmi 🎬 Kaydet, unutma!
-1. Metropolis · 2. Yedinci Mühür · 3. Persona · 4. İz Sürücü · 5. Cinayet Günlüğü
+Geceleri İzlenmez 5 Korku Filmi 🎬 Kaydet, unutma!
+1. Alien: Romulus · 2. Konuş Benimle · 3. Kötü Ruh · 4. #살아있다 · 5. Gizli Gerçek
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #dram #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #korku #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
