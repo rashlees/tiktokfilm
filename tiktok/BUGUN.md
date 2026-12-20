@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 19.12.2026
-## Tema: Korku · "Geceleri İzlenmez 5 Korku Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 20.12.2026
+## Tema: Romantik · "İçini Isıtacak 5 Romantik Film"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Geceleri İzlenmez 5 Korku Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **İçini Isıtacak 5 Romantik Film**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Geceleri İzlenmez 5 Korku Filmi 🍿
+İçini Isıtacak 5 Romantik Film 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Tek başına izleme dersem? 👻
+Bu 5 filmden sonra âşık olacaksın 💘
 
-1️⃣ Alien: Romulus (2024) — ⭐ 7.2
-     Uzay sömürgecileri Rain, Andy, Tyler, Kay, Bjorn ve Navarro, görünüşte tamamen terk edi...
-2️⃣ Konuş Benimle (2023) — ⭐ 7.1
-     Genç bir arkadaş grubu buldukları mumyalanmış lanetli bir eli kullanarak ruhları nasıl ...
-3️⃣ Kötü Ruh (1982) — ⭐ 7.2
-     Evlerinin bir mezarlık üzerine kurulu olduğunu bilmeyen Freeling ailesi kısa zamanda kö...
-4️⃣ #살아있다 (2020) — ⭐ 7.2
-     Aniden ortaya çıkan gizemli bir virüs salgını bir anda tüm Seul'u kaplar ve hızla kontr...
-5️⃣ Gizli Gerçek (2020) — ⭐ 7.2
-     Run, annesi tarafından herkesten ve her şeyden uzak bir şekilde yetiştirilen genç bir k...
+1️⃣ Bugün Aslında Dündü (1993) — ⭐ 7.6
+     Bir hava durumu spikeri olan Phil Connors, yapımcısı ve sevimli kameramanı ile birlikte...
+2️⃣ Rebecca (1940) — ⭐ 7.9
+     Genç bir kadın aşık olduğu yakışıklı Maxim De Winter'la evlendikten bir süre sonra Maxi...
+3️⃣ Sevgiler, Simon (2018) — ⭐ 8.0
+     Herkes gençlik yıllarında masalsı bir aşk hikayesini hak eder.
+4️⃣ Senden Önce Ben (2016) — ⭐ 7.9
+     Will Traynor zengin, başarılı, yakışıklı, yaşamayı seven ve istediği her şeye sahip ola...
+5️⃣ Üç Renk: Kırmızı (1994) — ⭐ 7.9
+     Genç ve güzel manken Valentine arabasıyla emekli bir yargıcın köpeğine çarpar.
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Geceleri İzlenmez 5 Korku Filmi 🎬 Kaydet, unutma!
-1. Alien: Romulus · 2. Konuş Benimle · 3. Kötü Ruh · 4. #살아있다 · 5. Gizli Gerçek
+İçini Isıtacak 5 Romantik Film 🎬 Kaydet, unutma!
+1. Bugün Aslında Dündü · 2. Rebecca · 3. Sevgiler, Simon · 4. Senden Önce Ben · 5. Üç Renk: Kırmızı
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #korku #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #romantik #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
