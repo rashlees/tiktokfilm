@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 23.12.2026
-## Tema: Bilim Kurgu · "Aklını Uçuracak 5 Bilim Kurgu"
+# 🎬 BUGÜNÜN VİDEOSU — 24.12.2026
+## Tema: Komedi · "Kahkaha Garantili 5 Komedi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Aklını Uçuracak 5 Bilim Kurgu**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Kahkaha Garantili 5 Komedi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Aklını Uçuracak 5 Bilim Kurgu 🍿
+Kahkaha Garantili 5 Komedi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Beynini yakacak 5 bilim kurgu filmi 🤯
+Gününü kurtaracak 5 komedi filmi 😂
 
-1️⃣ Lilo ve Stiç (2002) — ⭐ 7.6
-     Dünya dışından gelen bir hikayeyi anlatan bu nefis Disney animasyonu, vahşi ve dayanılm...
-2️⃣ Kirpi Sonic 3 (2024) — ⭐ 7.6
-     Süpersonik hızlarda koşabilen mavi bir kirpi olan Sonic'in maceralarını konu alan bu se...
-3️⃣ Ölümcül Deney (2026) — ⭐ 7.5
-     Uzak bir hastaneye paket götürmekle görevlendirilen talihsiz bir kurye, vardığında kend...
-4️⃣ 12 Maymun (1995) — ⭐ 7.6
-     Ölümcül bir virüs tüm dünyayı tehdit etmektedir.
-5️⃣ Beşinci Güç (1997) — ⭐ 7.6
-     23.
+1️⃣ Forrest Gump (1994) — ⭐ 8.5
+     Forrest Gump, düşük IQ’su olmasına rağmen, Amerikan tarihinin en önemli olaylarının tam...
+2️⃣ Oyuncak Hikayesi 5 (2026) — ⭐ 8.2
+     Bonnie'nin hediye olarak aldığı bir Lilypad tablete takıntılı hale gelmesiyle birlikte,...
+3️⃣ Roma Tatili (1953) — ⭐ 7.9
+     Audrey Hepburn'den ilk başrolünde Oscar'lı bir performans  Tam 10 dalda Oscar'a aday ol...
+4️⃣ Genç Frankenstein (1974) — ⭐ 7.9
+     Frederick Frankenstein, Amerika’da nöroloji alanında çalışmalar yapan genç ve azimli bi...
+5️⃣ Garsoniyer (1960) — ⭐ 8.2
+     "Garsoniyer - The Apartment" büyük bir şirkette çalışan ve yükselmek amacıyla, evini ga...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Aklını Uçuracak 5 Bilim Kurgu 🎬 Kaydet, unutma!
-1. Lilo ve Stiç · 2. Kirpi Sonic 3 · 3. Ölümcül Deney · 4. 12 Maymun · 5. Beşinci Güç
+Kahkaha Garantili 5 Komedi 🎬 Kaydet, unutma!
+1. Forrest Gump · 2. Oyuncak Hikayesi 5 · 3. Roma Tatili · 4. Genç Frankenstein · 5. Garsoniyer
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #bilimkurgu #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #komedi #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
