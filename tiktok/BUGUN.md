@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 24.12.2026
-## Tema: Komedi · "Kahkaha Garantili 5 Komedi"
+# 🎬 BUGÜNÜN VİDEOSU — 25.12.2026
+## Tema: Dram · "Yüreğine Dokunacak 5 Dram Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Kahkaha Garantili 5 Komedi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Yüreğine Dokunacak 5 Dram Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Kahkaha Garantili 5 Komedi 🍿
+Yüreğine Dokunacak 5 Dram Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Gününü kurtaracak 5 komedi filmi 😂
+Seni benden alacak 5 dram filmi 🥲
 
-1️⃣ Forrest Gump (1994) — ⭐ 8.5
-     Forrest Gump, düşük IQ’su olmasına rağmen, Amerikan tarihinin en önemli olaylarının tam...
-2️⃣ Oyuncak Hikayesi 5 (2026) — ⭐ 8.2
-     Bonnie'nin hediye olarak aldığı bir Lilypad tablete takıntılı hale gelmesiyle birlikte,...
-3️⃣ Roma Tatili (1953) — ⭐ 7.9
-     Audrey Hepburn'den ilk başrolünde Oscar'lı bir performans  Tam 10 dalda Oscar'a aday ol...
-4️⃣ Genç Frankenstein (1974) — ⭐ 7.9
-     Frederick Frankenstein, Amerika’da nöroloji alanında çalışmalar yapan genç ve azimli bi...
-5️⃣ Garsoniyer (1960) — ⭐ 8.2
-     "Garsoniyer - The Apartment" büyük bir şirkette çalışan ve yükselmek amacıyla, evini ga...
+1️⃣ Full Metal Jacket (1987) — ⭐ 8.1
+     Yönetmen Stanley Kubrick, Full Metal Jacket filminde savaşın ve askerliğin, insanların ...
+2️⃣ Bisiklet Hırsızları (1948) — ⭐ 8.2
+     İkinci Dünya Savaşı sonrasında geçen hikaye, fakir bir babanın ve oğlunun dramını anlat...
+3️⃣ Joker (2019) — ⭐ 8.1
+     Joker, başarısız bir komedyen olan Arthur Fleck'in hayatına odaklanıyor.
+4️⃣ Mukaddes Vazife (1981) — ⭐ 8.1
+     1979 yılında çekilmiş 1981 yılında vizyona giren, İkinci Dünya Savaşı'nda U-96 adlı tip...
+5️⃣ Enzo: Yağmurda Yarış Sanatı (2019) — ⭐ 8.1
+     İnsana yakın bir ruha ve filozof bir zihne sahip olan Enzo adındaki köpek, hayatını bir...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Kahkaha Garantili 5 Komedi 🎬 Kaydet, unutma!
-1. Forrest Gump · 2. Oyuncak Hikayesi 5 · 3. Roma Tatili · 4. Genç Frankenstein · 5. Garsoniyer
+Yüreğine Dokunacak 5 Dram Filmi 🎬 Kaydet, unutma!
+1. Full Metal Jacket · 2. Bisiklet Hırsızları · 3. Joker · 4. Mukaddes Vazife · 5. Enzo: Yağmurda Yarış Sanatı
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #komedi #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #dram #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
