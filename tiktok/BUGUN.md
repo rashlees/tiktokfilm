@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 25.12.2026
-## Tema: Dram · "Yüreğine Dokunacak 5 Dram Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 26.12.2026
+## Tema: Korku · "Geceleri İzlenmez 5 Korku Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Yüreğine Dokunacak 5 Dram Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Geceleri İzlenmez 5 Korku Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Yüreğine Dokunacak 5 Dram Filmi 🍿
+Geceleri İzlenmez 5 Korku Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Seni benden alacak 5 dram filmi 🥲
+Tek başına izleme dersem? 👻
 
-1️⃣ Full Metal Jacket (1987) — ⭐ 8.1
-     Yönetmen Stanley Kubrick, Full Metal Jacket filminde savaşın ve askerliğin, insanların ...
-2️⃣ Bisiklet Hırsızları (1948) — ⭐ 8.2
-     İkinci Dünya Savaşı sonrasında geçen hikaye, fakir bir babanın ve oğlunun dramını anlat...
-3️⃣ Joker (2019) — ⭐ 8.1
-     Joker, başarısız bir komedyen olan Arthur Fleck'in hayatına odaklanıyor.
-4️⃣ Mukaddes Vazife (1981) — ⭐ 8.1
-     1979 yılında çekilmiş 1981 yılında vizyona giren, İkinci Dünya Savaşı'nda U-96 adlı tip...
-5️⃣ Enzo: Yağmurda Yarış Sanatı (2019) — ⭐ 8.1
-     İnsana yakın bir ruha ve filozof bir zihne sahip olan Enzo adındaki köpek, hayatını bir...
+1️⃣ Siyah Kuğu (2010) — ⭐ 7.7
+     Genç bir kadın olan Nina, yetenekli bir balerindir.
+2️⃣ Zombilerin Şafağı (2004) — ⭐ 7.5
+     Shaun, hayatında ciddi olarak daha hiçbir şeyi başaramamıştır.
+3️⃣ Kötü Ruh: Cehennem Ateşi (2026) — ⭐ 7.5
+     Kocasını kaybetmesinin ardından teselli arayan genç bir kadın, eşinin ailesiyle birlikt...
+4️⃣ Sinek (1986) — ⭐ 7.5
+     Seth Brundle, karizmatik bir karakteri olan, hafif çılgın bir bilim adamıdır.
+5️⃣ Frankenstein (1931) — ⭐ 7.5
+     Genç bilim adamı Henry Frankenstein gözlerden uzak şatosunda gizli bir deney üzerinde ç...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Yüreğine Dokunacak 5 Dram Filmi 🎬 Kaydet, unutma!
-1. Full Metal Jacket · 2. Bisiklet Hırsızları · 3. Joker · 4. Mukaddes Vazife · 5. Enzo: Yağmurda Yarış Sanatı
+Geceleri İzlenmez 5 Korku Filmi 🎬 Kaydet, unutma!
+1. Siyah Kuğu · 2. Zombilerin Şafağı · 3. Kötü Ruh: Cehennem Ateşi · 4. Sinek · 5. Frankenstein
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #dram #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #korku #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
