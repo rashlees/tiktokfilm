@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 26.12.2026
-## Tema: Korku · "Geceleri İzlenmez 5 Korku Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 27.12.2026
+## Tema: Romantik · "İçini Isıtacak 5 Romantik Film"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Geceleri İzlenmez 5 Korku Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **İçini Isıtacak 5 Romantik Film**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Geceleri İzlenmez 5 Korku Filmi 🍿
+İçini Isıtacak 5 Romantik Film 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Tek başına izleme dersem? 👻
+Bu 5 filmden sonra âşık olacaksın 💘
 
-1️⃣ Siyah Kuğu (2010) — ⭐ 7.7
-     Genç bir kadın olan Nina, yetenekli bir balerindir.
-2️⃣ Zombilerin Şafağı (2004) — ⭐ 7.5
-     Shaun, hayatında ciddi olarak daha hiçbir şeyi başaramamıştır.
-3️⃣ Kötü Ruh: Cehennem Ateşi (2026) — ⭐ 7.5
-     Kocasını kaybetmesinin ardından teselli arayan genç bir kadın, eşinin ailesiyle birlikt...
-4️⃣ Sinek (1986) — ⭐ 7.5
-     Seth Brundle, karizmatik bir karakteri olan, hafif çılgın bir bilim adamıdır.
-5️⃣ Frankenstein (1931) — ⭐ 7.5
-     Genç bilim adamı Henry Frankenstein gözlerden uzak şatosunda gizli bir deney üzerinde ç...
+1️⃣ Hiroşima Sevgilim (1959) — ⭐ 7.7
+     Yıl 1959.
+2️⃣ Kefaret (2007) — ⭐ 7.6
+     1935 yazının en sıcak günleri...
+3️⃣ Arzunun Kanatları (1987) — ⭐ 7.8
+     ‘‘Şimdi pes etmeli miyim?
+4️⃣ Kırmızı Pabuçlar ve Yedi Cüceler (2019) — ⭐ 7.7
+     Pamuk Prenses, babasını üvey annesi olan kötü kalpli cadı kraliçenin elinden kurtarmak ...
+5️⃣ Uzaktaki Anılar (2002) — ⭐ 7.7
+     İçinde bulunduğu çetenin başı belaya girince Landon Carter, bir anda kendini okul tiyat...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Geceleri İzlenmez 5 Korku Filmi 🎬 Kaydet, unutma!
-1. Siyah Kuğu · 2. Zombilerin Şafağı · 3. Kötü Ruh: Cehennem Ateşi · 4. Sinek · 5. Frankenstein
+İçini Isıtacak 5 Romantik Film 🎬 Kaydet, unutma!
+1. Hiroşima Sevgilim · 2. Kefaret · 3. Arzunun Kanatları · 4. Kırmızı Pabuçlar ve Yedi Cüceler · 5. Uzaktaki Anılar
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #korku #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #romantik #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
