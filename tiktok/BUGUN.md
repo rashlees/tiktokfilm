@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 27.12.2026
-## Tema: Romantik · "İçini Isıtacak 5 Romantik Film"
+# 🎬 BUGÜNÜN VİDEOSU — 28.12.2026
+## Tema: Aksiyon · "Nefes Kesen 5 Aksiyon Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **İçini Isıtacak 5 Romantik Film**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Nefes Kesen 5 Aksiyon Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-İçini Isıtacak 5 Romantik Film 🍿
+Nefes Kesen 5 Aksiyon Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Bu 5 filmden sonra âşık olacaksın 💘
+Adrenalin arıyorsan bu 5 film tam sana göre 👊
 
-1️⃣ Hiroşima Sevgilim (1959) — ⭐ 7.7
-     Yıl 1959.
-2️⃣ Kefaret (2007) — ⭐ 7.6
-     1935 yazının en sıcak günleri...
-3️⃣ Arzunun Kanatları (1987) — ⭐ 7.8
-     ‘‘Şimdi pes etmeli miyim?
-4️⃣ Kırmızı Pabuçlar ve Yedi Cüceler (2019) — ⭐ 7.7
-     Pamuk Prenses, babasını üvey annesi olan kötü kalpli cadı kraliçenin elinden kurtarmak ...
-5️⃣ Uzaktaki Anılar (2002) — ⭐ 7.7
-     İçinde bulunduğu çetenin başı belaya girince Landon Carter, bir anda kendini okul tiyat...
+1️⃣ Tanrı ile Günah ve Cezaya 2 : Son 49 gün (2018) — ⭐ 8.0
+     Üç ölüm meleği  itfaiyeci Ja-hong'un reenkarne olmasından sonra, 49.
+2️⃣ Cesur Yürek (1995) — ⭐ 7.9
+     13.
+3️⃣ Özel Tim (2007) — ⭐ 8.1
+     1997 yılında papa Brezilya'ya bir ziyaret yapacaktır.
+4️⃣ Dragon Ball Super: Broly (2018) — ⭐ 8.0
+     Dünya, Güç Turnuvası'nın ardından barışçıldır.
+5️⃣ Tanrı ile Günah ve Cezaya: İki Dünya (2017) — ⭐ 8.1
+     Beklenmedik bir şekilde ölen itfaiyeci Ja-hong, üç öbür dünya gardiyanı tarafından ahir...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-İçini Isıtacak 5 Romantik Film 🎬 Kaydet, unutma!
-1. Hiroşima Sevgilim · 2. Kefaret · 3. Arzunun Kanatları · 4. Kırmızı Pabuçlar ve Yedi Cüceler · 5. Uzaktaki Anılar
+Nefes Kesen 5 Aksiyon Filmi 🎬 Kaydet, unutma!
+1. Tanrı ile Günah ve Cezaya 2 : Son 49 gün · 2. Cesur Yürek · 3. Özel Tim · 4. Dragon Ball Super: Broly · 5. Tanrı ile Günah ve Cezaya: İki Dünya
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #romantik #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #aksiyon #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
