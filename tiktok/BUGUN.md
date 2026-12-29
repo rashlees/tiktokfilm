@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 28.12.2026
-## Tema: Aksiyon · "Nefes Kesen 5 Aksiyon Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 29.12.2026
+## Tema: Gerilim · "Uykunu Kaçıracak 5 Gerilim Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Nefes Kesen 5 Aksiyon Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Uykunu Kaçıracak 5 Gerilim Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Nefes Kesen 5 Aksiyon Filmi 🍿
+Uykunu Kaçıracak 5 Gerilim Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Adrenalin arıyorsan bu 5 film tam sana göre 👊
+Sonunu tahmin edemeyeceğin 5 gerilim 😱
 
-1️⃣ Tanrı ile Günah ve Cezaya 2 : Son 49 gün (2018) — ⭐ 8.0
-     Üç ölüm meleği  itfaiyeci Ja-hong'un reenkarne olmasından sonra, 49.
-2️⃣ Cesur Yürek (1995) — ⭐ 7.9
-     13.
-3️⃣ Özel Tim (2007) — ⭐ 8.1
-     1997 yılında papa Brezilya'ya bir ziyaret yapacaktır.
-4️⃣ Dragon Ball Super: Broly (2018) — ⭐ 8.0
-     Dünya, Güç Turnuvası'nın ardından barışçıldır.
-5️⃣ Tanrı ile Günah ve Cezaya: İki Dünya (2017) — ⭐ 8.1
-     Beklenmedik bir şekilde ölen itfaiyeci Ja-hong, üç öbür dünya gardiyanı tarafından ahir...
+1️⃣ Prey (2022) — ⭐ 7.6
+     300 yıl önce Comanche Nation'da geçen Prey, azılı ve çok yetenekli bir savaşçı olan gen...
+2️⃣ Enigma (2014) — ⭐ 8.0
+     1952 kışında İngiliz yetkililer bir soygun ihbarını araştırmak üzere Alan Turing’in evi...
+3️⃣ Çin Mahallesi (1974) — ⭐ 7.9
+     Mulwray'in karısı Evelyn, özel dedektif Jake Gittes'den kocasının diğer kadınlarla olan...
+4️⃣ Diğerleri (2001) — ⭐ 7.6
+     İkinci Dünya Savaşı sonrası New Jersey...
+5️⃣ Bacurau (2019) — ⭐ 7.6
+     Anaerkil bir köy, bir cenaze ve köyün haritalardan silinmesine yol açan bir komplo… Yak...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Nefes Kesen 5 Aksiyon Filmi 🎬 Kaydet, unutma!
-1. Tanrı ile Günah ve Cezaya 2 : Son 49 gün · 2. Cesur Yürek · 3. Özel Tim · 4. Dragon Ball Super: Broly · 5. Tanrı ile Günah ve Cezaya: İki Dünya
+Uykunu Kaçıracak 5 Gerilim Filmi 🎬 Kaydet, unutma!
+1. Prey · 2. Enigma · 3. Çin Mahallesi · 4. Diğerleri · 5. Bacurau
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #aksiyon #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #gerilim #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
