@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 30.12.2026
-## Tema: Bilim Kurgu · "Aklını Uçuracak 5 Bilim Kurgu"
+# 🎬 BUGÜNÜN VİDEOSU — 31.12.2026
+## Tema: Komedi · "Kahkaha Garantili 5 Komedi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Aklını Uçuracak 5 Bilim Kurgu**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Kahkaha Garantili 5 Komedi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Aklını Uçuracak 5 Bilim Kurgu 🍿
+Kahkaha Garantili 5 Komedi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Beynini yakacak 5 bilim kurgu filmi 🤯
+Gününü kurtaracak 5 komedi filmi 😂
 
-1️⃣ Yaratığın Dönüşü (1986) — ⭐ 8.0
-     Nostromo'dan kurtulan tek kişi olan Teğmen Ellen Ripley, yarım yüzyıllık derin uykusund...
-2️⃣ Matrix (1999) — ⭐ 8.3
-     Bir bilgisayar programcısı olan Thomas Anderson aynı zamanda Neo takma isimli çok usta ...
-3️⃣ Avengers: Endgame (2019) — ⭐ 8.2
-     Thanos'un Sonsuzluk Taşları'nı kullanarak evrenin yarısını yok etmesinin ardından Yenil...
-4️⃣ Doctor Who: The Day of the Doctor (2013) — ⭐ 8.2
-     Doctor Who'nun 50.
-5️⃣ Terminatör 2: Mahşer Günü (1991) — ⭐ 8.2
-     Sarah Connor'ın Skynet tarafından gelecekten gönderilen Terminator'ın elinden kurtulmas...
+1️⃣ Koro - Mösyö Mathieu'nun Asi Çocukları (2004) — ⭐ 7.7
+     Fond de l’Etang, Fransa’da bir sayfiyede sorunlu erkek çocukları için eğitim veren bir ...
+2️⃣ Mayday (2026) — ⭐ 7.7
+     Bir ABD Deniz Kuvvetleri pilotu, Soğuk Savaş sırasında çok gizli bir göreve çıkar ve dü...
+3️⃣ Şampiyon Keçi: Tüm Zamanların En İyisi (2026) — ⭐ 8.0
+     Büyük hayalleri olan minik bir keçi olan Will, hayatında bir kez karşına çıkacak bir fı...
+4️⃣ Geleceğe Dönüş II (1989) — ⭐ 7.8
+     Marty bu kez 2015'e gidip henüz doğmamış çocuğuna yardım etmek zorunda kalacak.
+5️⃣ Yukarı Bak (2009) — ⭐ 8.0
+     Hayatı boyunca yaşamak istediği macera hayalini gerçekleştirmek için evine binlerce bal...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Aklını Uçuracak 5 Bilim Kurgu 🎬 Kaydet, unutma!
-1. Yaratığın Dönüşü · 2. Matrix · 3. Avengers: Endgame · 4. Doctor Who: The Day of the Doctor · 5. Terminatör 2: Mahşer Günü
+Kahkaha Garantili 5 Komedi 🎬 Kaydet, unutma!
+1. Koro - Mösyö Mathieu'nun Asi Çocukları · 2. Mayday · 3. Şampiyon Keçi: Tüm Zamanların En İyisi · 4. Geleceğe Dönüş II · 5. Yukarı Bak
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #bilimkurgu #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #komedi #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
