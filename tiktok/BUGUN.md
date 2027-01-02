@@ -1,5 +1,5 @@
-# 🎬 BUGÜNÜN VİDEOSU — 01.01.2027
-## Tema: Dram · "Yüreğine Dokunacak 5 Dram Filmi"
+# 🎬 BUGÜNÜN VİDEOSU — 02.01.2027
+## Tema: Korku · "Geceleri İzlenmez 5 Korku Filmi"
 
 ---
 
@@ -7,7 +7,7 @@
 1. `tiktok/afis/` klasöründeki 1-2-3-4-5.jpg afişlerini sırayla ekle (her biri ~3 sn)
 2. Her afişin üstüne aşağıdaki METNİ yaz (kopyala-yapıştır)
 3. Trend bir müzik seç (CapCut → Ses → Trend)
-4. Başlığı en başa 1 sn "kapak" olarak koy: **Yüreğine Dokunacak 5 Dram Filmi**
+4. Başlığı en başa 1 sn "kapak" olarak koy: **Geceleri İzlenmez 5 Korku Filmi**
 5. Videoyu indir, TikTok/Reels/Shorts'a yükle
 
 ---
@@ -15,21 +15,21 @@
 ## 🎞️ EKRAN METİNLERİ (afişlerin üstüne)
 
 **KAPAK (ilk kare):**
-Yüreğine Dokunacak 5 Dram Filmi 🍿
+Geceleri İzlenmez 5 Korku Filmi 🍿
 
 **Açılış sözü (sesli/yazılı):**
-Seni benden alacak 5 dram filmi 🥲
+Tek başına izleme dersem? 👻
 
-1️⃣ Perde Açılıyor (1950) — ⭐ 8.1
-     En İyi Film başta olmak üzere tam 6 Oscar'lı bir başyapıt  Ünlü yıldız Margo Channing (...
-2️⃣ Baba (2020) — ⭐ 8.1
-     Anthony 80 yaşında, biraz huysuz, ısrarla yalnız yaşamak isteyen ve kızının kendisine ö...
-3️⃣ Mucize (2017) — ⭐ 8.1
-     R.J.
-4️⃣ İçimdeki Yangın (2010) — ⭐ 8.1
-     Aile dostları olan bir avukatın çağrısı üzerine annelerinin ölümünün ardından kendileri...
-5️⃣ Yaralı Yüz (1983) — ⭐ 8.2
-     Tony Montana isimli Kübalı suçlu, Miami'ye gelip uyuşturucu lordu Robert Loggia'nın emr...
+1️⃣ Vahşet (1987) — ⭐ 7.5
+     Maceraya düşkün bir genç olan Ash, sevgilisi Linda ile ormanlık bir bölgedeki bir barak...
+2️⃣ Cevher (2024) — ⭐ 7.1
+     Bir aerobik programının yıldızı olan Elisabeth Sparkle, ilerleyen yaşı yüzünden 50.
+3️⃣ Şeytan Çıkmazı (1987) — ⭐ 7.1
+     Louis Cypher adlı gizemli bir müşteri, özel dedektif Harry Angel'dan bir adamı bulmasın...
+4️⃣ Drakula (1931) — ⭐ 7.2
+     John Harker, gizemli ve kolay kolay ele geçmeyen Kont Drakula'yla bir emlâk anlaşması y...
+5️⃣ Merihten Saldıranlar (1956) — ⭐ 7.4
+     Kaliforniya'nın küçük bir yerleşimi olan Santa Mira'nın sakinleri, bir süredir yakınlar...
 
 **KAPANIŞ (son kare):**
 Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
@@ -37,10 +37,10 @@ Hangisini izledin? 👇 Tam liste ve "nerede izlenir" bilgisi → filmarsivi
 ---
 
 ## ✍️ TIKTOK AÇIKLAMASI (kopyala-yapıştır)
-Yüreğine Dokunacak 5 Dram Filmi 🎬 Kaydet, unutma!
-1. Perde Açılıyor · 2. Baba · 3. Mucize · 4. İçimdeki Yangın · 5. Yaralı Yüz
+Geceleri İzlenmez 5 Korku Filmi 🎬 Kaydet, unutma!
+1. Vahşet · 2. Cevher · 3. Şeytan Çıkmazı · 4. Drakula · 5. Merihten Saldıranlar
 Tam liste ve nerede izleneceği profildeki linkte 🔗
-#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #dram #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
+#film #filmönerisi #dizi #netflix #filmtavsiyesi #izlenmesigerekenfilmler #korku #filmarşivi #sinema #keşfet #fyp #keşfetteyiz
 
 ---
 
